@@ -1,0 +1,10 @@
+# Minimal runtime dependencies (AAS tools omitted).
+# The full requirements.txt adds basyx-python-sdk for the aas_* tools;
+# on machines where that package will not install, use this file instead:
+#   pip install -r requirements-min.txt
+
+# MCP SDK. Floor matches the tool annotations/resource templates verified.
+mcp>=1.30.0,<2
+
+# .NET interop for the EPLAN API (loads Eplan.EplApi.*u.dll)
+pythonnet>=3.0.0

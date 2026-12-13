@@ -2,25 +2,29 @@
 
 ## mcp-server/
 
-本仓库 `mcp-server/` 目录收录的是开源项目 **eplan-mcp** 的源码副本，用于离线部署与版本固化。
+`mcp-server/` 是开源项目 **eplan-mcp** 的**派生副本**：以上游为基线，叠加了在 EPLAN Electric P8 2.9.4 实机验证中必须的适配改动。
 
 - 上游地址：https://github.com/Canary-ECAD/eplan-mcp
-- 收录时的上游提交：`6df8d83b3d1c4e5b5b915e7c8cec26db90fd4f2c`
-- 许可证：MIT
-- 版权：Copyright (c) 2025 Christian D. Lopez
+- 基线提交：`6df8d83b3d1c4e5b5b915e7c8cec26db90fd4f2c`（基线之后上游仍有更新，本副本未跟进）
+- 许可证：MIT — Copyright (c) 2025 Christian D. Lopez，原文见 `mcp-server/LICENSE`
 
-原文许可证见 `mcp-server/LICENSE`，未做任何修改。按 MIT 条款，二次分发需保留该版权声明与许可文本。
+按 MIT 条款，二次分发保留上述版权声明与许可文本。
 
-本地收录时的改动仅限于**非功能性的仓库整理**：
+### 相对上游的改动
 
-- 剔除版本控制目录、CI 配置与客户端市场元数据（`.git/`、`.github/`、`.devin/`、`.claude-plugin/`）
-- 未修改任何服务端代码逻辑
+| 类别 | 内容 |
+|---|---|
+| 2.9 兼容 | 脚本编译的目标框架与 `csc.exe` 调用参数调整 |
+| 2.9 兼容 | 文件路径 8.3 短名归一化（含空格/中文路径会被脚本宿主静默忽略） |
+| 2.9 兼容 | 部分 action 的 Category 双名回退（版本间命名差异） |
+| 结构 | 剔除版本控制目录、CI 配置、客户端市场元数据与多语言 README；保留 `tools.json`、`ACTION_COVERAGE.md`、`TOKEN_COST.md` |
+| 脚本 | 新增 `check_setup.py`（环境自检）、`mcp_server/build_block.py`（端子排框图示例，路径改为运行期解析） |
 
-如需与上游同步，直接 `git pull` 上游对应目录覆盖即可。
+未改动的部分保持上游原样。与上游同步时请以 diff 方式合并，勿整目录覆盖——上表第 1–3 项会被冲掉。
 
-## 本仓库自有内容
+## EPLAN 数据
 
-`skill/`、`docs/`、根目录文档为本项目自有内容，许可见根目录 `LICENSE`。
+仓库不含任何 EPLAN 软件自带数据（符号库、模板、演示工程 `.edb`）。`docs/images/` 下仅有截图。
 
 ## 商标
 
