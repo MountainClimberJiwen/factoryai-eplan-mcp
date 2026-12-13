@@ -1,0 +1,78 @@
+# Python Environment
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configuration & Secrets
+.env
+.env.*
+!.env.example
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# AutoGen & RAG Databases
+# ChromaDB persistence folders (auto-generated)
+tmp/
+chromadb/
+.chromadb/
+chroma_db/
+chroma_db_sota/
+rag_db_llama_chroma/
+*.db
+*.sqlite3
+cache/
+
+# Microsoft AutoGen Specific
+.cache/
+autogen_cache/
+
+# Logs
+*.log
+logs/
+
+# Operating System common files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+skills-lock.json
+
+.claude
+.agents
+.agent
+.jules
+
+# Local tooling
+node_modules/
+.wrangler/
+.dev.vars
+*.ndjson
+
+
+# Generated EPLAN scripts and their result files (runtime artifacts)
+python/mcp_server/scripts/generated/*.cs
+python/mcp_server/scripts/results/*.json
+python/mcp_server/scripts/ops/
+
+# Local investigation notes: these hold live measurements from a real
+# workstation (customer project paths, usernames, private add-in names) and
+# must never be committed. Publish findings through an issue instead.
+ISSUE_*_PLAN.md
+**/ISSUE_*_PLAN.md
+
+# graphify knowledge graph: local, rebuilt with `graphify update .`
+graphify-out/
+
+# Local experiment notes, not for the repo
+docs/experiments/

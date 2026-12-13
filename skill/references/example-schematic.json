@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "job": {
+    "name": "motor-starter-demo",
+    "target_project": "D:\\EPLAN-Work\\Motor-Starter-Demo-Copy.elk",
+    "eplan_version": "auto",
+    "variant": "Electric P8"
+  },
+  "drawing": { "grid_mm": 1.0 },
+  "safety": {
+    "project_copy_confirmed": true,
+    "require_exclusive": true
+  },
+  "pages": [
+    {
+      "id": "power",
+      "type": "Circuit",
+      "plant": "P1",
+      "location": "L1",
+      "counter": 1
+    }
+  ],
+  "operations": [
+    {
+      "id": "m1",
+      "type": "function",
+      "page": "power",
+      "symbol_library": "IEC_symbol",
+      "symbol": "M3",
+      "variant": 0,
+      "name": "=P1+L1-M1",
+      "position": { "x": 100.0, "y": 100.0 }
+    },
+    {
+      "id": "w1",
+      "type": "connection_line",
+      "page": "power",
+      "points": [
+        { "x": 100.0, "y": 104.0 },
+        { "x": 120.0, "y": 104.0 },
+        { "x": 120.0, "y": 120.0 }
+      ]
+    }
+  ]
+}

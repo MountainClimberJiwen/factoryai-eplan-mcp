@@ -1,0 +1,4 @@
+interface:
+  display_name: "EPLAN Automate"
+  short_description: "Generate and verify EPLAN automation jobs"
+  default_prompt: "Use $eplan-automate to generate and validate an EPLAN schematic automation job from my circuit requirements."
