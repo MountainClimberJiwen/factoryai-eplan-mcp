@@ -1,5 +1,7 @@
 # factoryai-eplan-mcp
 
+> **FactoryAI** · 下一代电气自动化设备开发平台 ｜ <https://factoryai.ltd/> ｜ ljwscu@gmail.com
+
 面向 **EPLAN Electric P8** 的 AI 自动化工具集：一个本地 MCP 服务器（AI 直连正在运行的 EPLAN 并执行动作）+ 一个 Skill（教 AI 按正确流程生成、编译、执行、校验 EPLAN 作业）。
 
 本仓库用于在任意一台 Windows 机器上**从零复现**这套环境，源码已按 EPLAN 2.9 实机验证的形态固化。
